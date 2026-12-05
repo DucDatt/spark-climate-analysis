@@ -1,0 +1,124 @@
+{
+  "run_id": "ghcn-full",
+  "app_id": "spark-4f768513a7d841808c61ce0f89b5b0f7",
+  "started_utc": "2026-11-07T10:06:19.331796+00:00",
+  "executors": 6,
+  "executor_cores": 2,
+  "executor_memory": "2560m",
+  "shuffle_partitions": "128",
+  "spark_version": "4.0.4",
+  "driver_host": "ghcn-full-driver",
+  "stages": [
+    {
+      "stage": "etl",
+      "raw_rows": 3258458131,
+      "clean_rows": 2028420898,
+      "raw_gz_bytes": 14460911366,
+      "raw_files": 265,
+      "parquet_bytes": 8769097443,
+      "seconds": 1368.56
+    },
+    {
+      "stage": "profile",
+      "elements": [
+        {
+          "element": "PRCP",
+          "rows": 1098191020,
+          "stations": 136682,
+          "first_year": 1750,
+          "last_year": 2026
+        },
+        {
+          "element": "TMAX",
+          "rows": 465924684,
+          "stations": 44803,
+          "first_year": 1750,
+          "last_year": 2026
+        },
+        {
+          "element": "TMIN",
+          "rows": 464305194,
+          "stations": 44907,
+          "first_year": 1750,
+          "last_year": 2026
+        }
+      ],
+      "stations_total": 133041,
+      "stations_vn": 56,
+      "seconds": 260.89
+    },
+    {
+      "stage": "format",
+      "csv_gz_seconds": 165.45,
+      "parquet_seconds": 9.61,
+      "csv_bytes_scanned": 4508682879,
+      "parquet_bytes_scanned": 1451874644,
+      "years": [
+        26,
+        26
+      ],
+      "seconds": 175.47
+    },
+    {
+      "stage": "normals",
+      "rows": 654571,
+      "stations": 27290,
+      "seconds": 251.68
+    },
+    {
+      "stage": "anomaly",
+      "global_rows": 150,
+      "vn_rows": 36,
+      "station_years": 1327144,
+      "seconds": 100.44
+    },
+    {
+      "stage": "trend",
+      "stations": 10441,
+      "summary": [
+        {
+          "element": "TMAX",
+          "n": 5437,
+          "median_slope": 0.2795706593835412,
+          "share_warming": 0.8821041015265771
+        },
+        {
+          "element": "TMIN",
+          "n": 5004,
+          "median_slope": 0.2984608447145149,
+          "share_warming": 0.9242605915267785
+        }
+      ],
+      "seconds": 33.75
+    },
+    {
+      "stage": "heatwave",
+      "global_rows": 75,
+      "vn_rows": 33,
+      "events_total": 2387177,
+      "hw_days_total": 10160057,
+      "seconds": 59.41
+    },
+    {
+      "stage": "models",
+      "stations_eligible": 8181,
+      "stations": 3000,
+      "models": 2996,
+      "mae_model": 2.565,
+      "mae_persistence": 2.8198,
+      "mae_climatology": 3.8028,
+      "fit_seconds_total": 4790.0579,
+      "train_rows": 22818064.0,
+      "seconds": 676.05
+    },
+    {
+      "stage": "kmeans",
+      "stations": 11700,
+      "silhouette": 0.4012,
+      "seconds": 80.36
+    }
+  ],
+  "total_cores": 12,
+  "total_seconds": 3006.81,
+  "finished_utc": "2026-11-07T10:56:27.367458+00:00"
+}

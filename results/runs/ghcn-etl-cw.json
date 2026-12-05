@@ -1,0 +1,25 @@
+{
+  "run_id": "ghcn-etl-cw",
+  "app_id": "spark-9daacdb6ec7048e98ee7a6740ee489fd",
+  "started_utc": "2026-11-07T09:31:53.242103+00:00",
+  "executors": 2,
+  "executor_cores": 2,
+  "executor_memory": "3g",
+  "shuffle_partitions": "128",
+  "spark_version": "4.0.4",
+  "driver_host": "ghcn-etl-cw-driver",
+  "stages": [
+    {
+      "stage": "etl",
+      "raw_rows": 411532638,
+      "clean_rows": 220866674,
+      "raw_gz_bytes": 1899383387,
+      "raw_files": 11,
+      "parquet_bytes": 1036265906,
+      "seconds": 419.01
+    }
+  ],
+  "total_cores": 4,
+  "total_seconds": 419.04,
+  "finished_utc": "2026-11-07T09:38:53.050178+00:00"
+}

@@ -1,0 +1,64 @@
+sparkapplication.sparkoperator.k8s.io/ghcn-scale-e6 created
+ghcn-scale-e6 finished: COMPLETED after 1008s (incl. pod scheduling)
+=== stage etl start
+=== stage etl done in 180.44s  {'stage': 'etl', 'raw_rows': 448513227, 'clean_rows': 241163844, 'raw_gz_bytes': 2070020713, 'raw_files': 12, 'parquet_bytes': 1130383237, 'seconds': 180.44}
+=== stage normals start
+=== stage normals done in 261.52s  {'stage': 'normals', 'rows': 654571, 'stations': 27290, 'seconds': 261.52}
+=== stage anomaly start
+=== stage anomaly done in 96.97s  {'stage': 'anomaly', 'global_rows': 150, 'vn_rows': 36, 'station_years': 1327144, 'seconds': 96.97}
+=== stage trend start
+=== stage trend done in 35.56s  {'stage': 'trend', 'stations': 10441, 'summary': [{'element': 'TMAX', 'n': 5437, 'median_slope': 0.2795706593835454, 'share_warming': 0.8821041015265771}, {'element': 'TMIN', 'n': 5004, 'median_slope': 0.2984608447145145, 'share_warming': 0.9242605915267785}], 'seconds': 35.56}
+=== stage heatwave start
+=== stage heatwave done in 50.27s  {'stage': 'heatwave', 'global_rows': 75, 'vn_rows': 33, 'events_total': 2387834, 'hw_days_total': 10163161, 'seconds': 50.27}
+=== stage models start
+=== stage models done in 201.08s  {'stage': 'models', 'stations_eligible': 8181, 'stations': 800, 'models': 800, 'mae_model': 2.5796, 'mae_persistence': 2.8335, 'mae_climatology': 3.8229, 'fit_seconds_total': 1307.8212, 'train_rows': 6079196.0, 'seconds': 201.08}
+=== stage kmeans start
+=== stage kmeans done in 75.65s  {'stage': 'kmeans', 'stations': 11700, 'silhouette': 0.3651, 'seconds': 75.65}
+sparkapplication.sparkoperator.k8s.io/ghcn-scale-e4 created
+ghcn-scale-e4 finished: COMPLETED after 1268s (incl. pod scheduling)
+=== stage etl start
+=== stage etl done in 287.09s  {'stage': 'etl', 'raw_rows': 448513227, 'clean_rows': 241163844, 'raw_gz_bytes': 2070020713, 'raw_files': 12, 'parquet_bytes': 1130383237, 'seconds': 287.09}
+=== stage normals start
+=== stage normals done in 362.58s  {'stage': 'normals', 'rows': 654571, 'stations': 27290, 'seconds': 362.58}
+=== stage anomaly start
+=== stage anomaly done in 127.37s  {'stage': 'anomaly', 'global_rows': 150, 'vn_rows': 36, 'station_years': 1327144, 'seconds': 127.37}
+=== stage trend start
+=== stage trend done in 33.55s  {'stage': 'trend', 'stations': 10441, 'summary': [{'element': 'TMAX', 'n': 5437, 'median_slope': 0.2795706593835395, 'share_warming': 0.8821041015265771}, {'element': 'TMIN', 'n': 5004, 'median_slope': 0.29846084471451456, 'share_warming': 0.9242605915267785}], 'seconds': 33.55}
+=== stage heatwave start
+=== stage heatwave done in 62.65s  {'stage': 'heatwave', 'global_rows': 75, 'vn_rows': 33, 'events_total': 2388051, 'hw_days_total': 10164468, 'seconds': 62.65}
+=== stage models start
+=== stage models done in 246.28s  {'stage': 'models', 'stations_eligible': 8181, 'stations': 800, 'models': 800, 'mae_model': 2.5796, 'mae_persistence': 2.8335, 'mae_climatology': 3.8229, 'fit_seconds_total': 1237.9763, 'train_rows': 6079196.0, 'seconds': 246.28}
+=== stage kmeans start
+=== stage kmeans done in 46.39s  {'stage': 'kmeans', 'stations': 11700, 'silhouette': 0.3629, 'seconds': 46.39}
+sparkapplication.sparkoperator.k8s.io/ghcn-scale-e2 created
+ghcn-scale-e2 finished: COMPLETED after 1877s (incl. pod scheduling)
+=== stage etl start
+=== stage etl done in 407.03s  {'stage': 'etl', 'raw_rows': 448513227, 'clean_rows': 241163844, 'raw_gz_bytes': 2070020713, 'raw_files': 12, 'parquet_bytes': 1130383237, 'seconds': 407.03}
+=== stage normals start
+=== stage normals done in 565.07s  {'stage': 'normals', 'rows': 654571, 'stations': 27290, 'seconds': 565.07}
+=== stage anomaly start
+=== stage anomaly done in 191.04s  {'stage': 'anomaly', 'global_rows': 150, 'vn_rows': 36, 'station_years': 1327144, 'seconds': 191.04}
+=== stage trend start
+=== stage trend done in 47.27s  {'stage': 'trend', 'stations': 10441, 'summary': [{'element': 'TMAX', 'n': 5437, 'median_slope': 0.27957065938354886, 'share_warming': 0.8821041015265771}, {'element': 'TMIN', 'n': 5004, 'median_slope': 0.29846084471451256, 'share_warming': 0.9242605915267785}], 'seconds': 47.27}
+=== stage heatwave start
+=== stage heatwave done in 96.33s  {'stage': 'heatwave', 'global_rows': 75, 'vn_rows': 33, 'events_total': 2387551, 'hw_days_total': 10161844, 'seconds': 96.33}
+=== stage models start
+=== stage models done in 429.82s  {'stage': 'models', 'stations_eligible': 8181, 'stations': 800, 'models': 800, 'mae_model': 2.5796, 'mae_persistence': 2.8335, 'mae_climatology': 3.8229, 'fit_seconds_total': 1169.5832, 'train_rows': 6079196.0, 'seconds': 429.82}
+=== stage kmeans start
+=== stage kmeans done in 48.82s  {'stage': 'kmeans', 'stations': 11700, 'silhouette': 0.3854, 'seconds': 48.82}
+sparkapplication.sparkoperator.k8s.io/ghcn-scale-e1 created
+ghcn-scale-e1 finished: COMPLETED after 3495s (incl. pod scheduling)
+=== stage etl start
+=== stage etl done in 801.29s  {'stage': 'etl', 'raw_rows': 448513227, 'clean_rows': 241163844, 'raw_gz_bytes': 2070020713, 'raw_files': 12, 'parquet_bytes': 1130383237, 'seconds': 801.29}
+=== stage normals start
+=== stage normals done in 1079.61s  {'stage': 'normals', 'rows': 654571, 'stations': 27290, 'seconds': 1079.61}
+=== stage anomaly start
+=== stage anomaly done in 339.06s  {'stage': 'anomaly', 'global_rows': 150, 'vn_rows': 36, 'station_years': 1327144, 'seconds': 339.06}
+=== stage trend start
+=== stage trend done in 72.44s  {'stage': 'trend', 'stations': 10441, 'summary': [{'element': 'TMAX', 'n': 5437, 'median_slope': 0.27957065938354364, 'share_warming': 0.8821041015265771}, {'element': 'TMIN', 'n': 5004, 'median_slope': 0.2984608447145143, 'share_warming': 0.9242605915267785}], 'seconds': 72.44}
+=== stage heatwave start
+=== stage heatwave done in 163.65s  {'stage': 'heatwave', 'global_rows': 75, 'vn_rows': 33, 'events_total': 2387323, 'hw_days_total': 10161121, 'seconds': 163.65}
+=== stage models start
+=== stage models done in 846.98s  {'stage': 'models', 'stations_eligible': 8181, 'stations': 800, 'models': 800, 'mae_model': 2.5796, 'mae_persistence': 2.8335, 'mae_climatology': 3.8229, 'fit_seconds_total': 1189.5965, 'train_rows': 6079196.0, 'seconds': 846.98}
+=== stage kmeans start
+=== stage kmeans done in 60.99s  {'stage': 'kmeans', 'stations': 11700, 'silhouette': 0.3995, 'seconds': 60.99}

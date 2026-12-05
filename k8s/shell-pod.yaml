@@ -1,0 +1,19 @@
+# Small helper pod with the data volume mounted: inspect files, copy results out.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ghcn-shell
+  namespace: spark-jobs
+spec:
+  containers:
+    - name: shell
+      image: docker.io/library/python:3.10-slim
+      command: ["sleep", "infinity"]
+      resources:
+        requests: {cpu: 100m, memory: 128Mi}
+        limits: {cpu: "1", memory: 1Gi}
+      volumeMounts:
+        - {name: data, mountPath: /data}
+  volumes:
+    - name: data
+      persistentVolumeClaim: {claimName: ghcn-data}

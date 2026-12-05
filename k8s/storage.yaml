@@ -1,0 +1,12 @@
+# Shared RWX volume for raw GHCN data, Parquet lake, Python libs and results.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ghcn-data
+  namespace: spark-jobs
+spec:
+  accessModes: ["ReadWriteMany"]
+  storageClassName: longhorn
+  resources:
+    requests:
+      storage: 35Gi

@@ -1,0 +1,20 @@
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+kubeconfig.yaml
+.env
+
+# Output do Claude và slide (không đưa lên git)
+Claude outputs/
+slides/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Log driver lớn (có thể sinh lại bằng scripts/run_app.sh)
+results/logs/

@@ -1,0 +1,28 @@
+{
+  "run_id": "ghcn-smoke-models",
+  "app_id": "spark-b6fa04f4bd7d425e8278fd4c4f433be0",
+  "started_utc": "2026-11-07T09:40:33.802774+00:00",
+  "executors": 2,
+  "executor_cores": 2,
+  "executor_memory": "3g",
+  "shuffle_partitions": "128",
+  "spark_version": "4.0.4",
+  "driver_host": "ghcn-smoke-models-driver",
+  "stages": [
+    {
+      "stage": "models",
+      "stations_eligible": 11951,
+      "stations": 40,
+      "models": 36,
+      "mae_model": 2.471,
+      "mae_persistence": 2.5885,
+      "mae_climatology": 3.679,
+      "fit_seconds_total": 48.0512,
+      "train_rows": 89140.0,
+      "seconds": 86.64
+    }
+  ],
+  "total_cores": 4,
+  "total_seconds": 86.65,
+  "finished_utc": "2026-11-07T09:42:01.364471+00:00"
+}

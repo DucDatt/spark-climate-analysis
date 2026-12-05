@@ -1,0 +1,8 @@
+ghcn-etl-cw 2
+ghcn-full 12
+ghcn-scale-e1 1
+ghcn-scale-e2 2
+ghcn-scale-e4 4
+ghcn-scale-e6 6
+ghcn-smoke-models 2
+ghcn-smoke 2

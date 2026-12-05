@@ -1,0 +1,111 @@
+{
+  "run_id": "ghcn-smoke",
+  "app_id": "spark-a9bf16b573b045efb8aa82d8180a7365",
+  "started_utc": "2026-11-07T09:13:13.147022+00:00",
+  "executors": 2,
+  "executor_cores": 2,
+  "executor_memory": "3g",
+  "shuffle_partitions": "128",
+  "spark_version": "4.0.4",
+  "driver_host": "ghcn-smoke-driver",
+  "stages": [
+    {
+      "stage": "etl",
+      "raw_rows": 411532638,
+      "clean_rows": 220866674,
+      "raw_gz_bytes": 1899383387,
+      "raw_files": 11,
+      "parquet_bytes": 804712894,
+      "seconds": 430.8
+    },
+    {
+      "stage": "profile",
+      "elements": [
+        {
+          "element": "PRCP",
+          "rows": 120129695,
+          "stations": 68919,
+          "first_year": 2015,
+          "last_year": 2025
+        },
+        {
+          "element": "TMAX",
+          "rows": 50346124,
+          "stations": 17955,
+          "first_year": 2015,
+          "last_year": 2025
+        },
+        {
+          "element": "TMIN",
+          "rows": 50390855,
+          "stations": 18020,
+          "first_year": 2015,
+          "last_year": 2025
+        }
+      ],
+      "stations_total": 133041,
+      "stations_vn": 56,
+      "seconds": 64.68
+    },
+    {
+      "stage": "format",
+      "csv_gz_seconds": 153.86,
+      "parquet_seconds": 4.51,
+      "csv_bytes_scanned": 1899383387,
+      "parquet_bytes_scanned": 160522840,
+      "years": [
+        11,
+        11
+      ],
+      "seconds": 158.45
+    },
+    {
+      "stage": "normals",
+      "rows": 846650,
+      "stations": 50060,
+      "seconds": 123.01
+    },
+    {
+      "stage": "anomaly",
+      "global_rows": 22,
+      "vn_rows": 2,
+      "station_years": 243652,
+      "seconds": 41.77
+    },
+    {
+      "stage": "trend",
+      "stations": 0,
+      "summary": [],
+      "seconds": 38.92
+    },
+    {
+      "stage": "heatwave",
+      "global_rows": 11,
+      "vn_rows": 1,
+      "events_total": 489182,
+      "hw_days_total": 2036733,
+      "seconds": 21.94
+    },
+    {
+      "stage": "models",
+      "stations_eligible": 11951,
+      "stations": 40,
+      "models": 36,
+      "mae_model": 2.612,
+      "mae_persistence": 2.5885,
+      "mae_climatology": 3.679,
+      "fit_seconds_total": 44.157,
+      "train_rows": 89140.0,
+      "seconds": 44.17
+    },
+    {
+      "stage": "kmeans",
+      "stations": 11724,
+      "silhouette": 0.3987,
+      "seconds": 48.76
+    }
+  ],
+  "total_cores": 4,
+  "total_seconds": 972.69,
+  "finished_utc": "2026-11-07T09:29:26.786106+00:00"
+}

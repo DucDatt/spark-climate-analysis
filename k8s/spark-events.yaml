@@ -1,0 +1,14 @@
+# Volume lưu event log của Spark (spark.eventLog.dir=/mnt/spark-events).
+# sparkapp.py gắn PVC tên "spark-events" vào driver, nên cần tạo trước khi chạy.
+# Dung lượng 5Gi là mức tự chọn; chỉnh storageClassName cho khớp cluster.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: spark-events
+  namespace: spark-jobs
+spec:
+  accessModes: ["ReadWriteMany"]
+  storageClassName: longhorn
+  resources:
+    requests:
+      storage: 5Gi
